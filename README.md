@@ -1,41 +1,59 @@
-### Hi there, I'm Shreyansh! 👋
+### Hi there, I'm Shreyansh Surana
 
-I am a Computer Science student (Class of 2027) passionate about **Systems Engineering** and **Full Stack Development**. I enjoy building high-performance applications and leveraging AI to solve real-world problems.
+Final-year **B.Tech Computer Science & Engineering** student (Class of 2027) focused on **Backend Systems**, **Document & Search Pipelines**, and **Full-Stack Engineering**.
 
-- 🌱 **Currently Learning:** Advanced Data Structures & Algorithms in C++ and refining my skills in the MERN stack & Next.js.
-- 💼 **Experience & Community:** GATE 2026 Qualified, Google Gemini Student Ambassador, and former Frontend Web Development Intern.
-- 👯 **Looking to Collaborate on:** Open-source C++ projects and AI-driven web applications.
+- 🌐 **Portfolio:** [shreyansh-surana.ai.studio](https://shreyansh-surana.ai.studio/)
+- 💼 **Experience:** Former Software Engineering Intern at **Costipro Technologies Pvt. Ltd. | BONC Network** (built FastAPI & SQL Server backend services, BrochureIQ document pipelines, and hybrid semantic search) & Frontend Web Development Intern at **Heal Bharat**.
+- 🏆 **Milestones:** **GATE 2026 Qualified (CS)** · **300+ DSA problems solved in C++** on [LeetCode](https://leetcode.com/u/ShreyanshSurana) · **Google Gemini Student Ambassador** · **Google Cloud "Arcade Legend"**.
+- 🤝 **Open to:** Backend & Software Engineering roles (2027) and open-source collaboration.
 
-### 🛠️ Languages and Tools
-
-**Languages:**
-<p align="left">
-  <a href="https://isocpp.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/></a>
-  <a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>
-</p>
-
-**Technologies & Frameworks:**
-<p align="left">
-  <a href="https://reactjs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/></a>
-  <a href="https://nextjs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="nextjs" width="40" height="40"/></a>
-  <a href="https://nodejs.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/></a>
-  <a href="https://expressjs.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/></a>
-  <a href="https://www.mongodb.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/></a>
-</p>
-
-**Tools:**
-<p align="left">
-  <a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>
-  <a href="https://code.visualstudio.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/></a>
-</p>
-
-### 🚀 Featured Projects
-*   **Second Brain:** A personal knowledge management application built using React to efficiently organize thoughts, resources, and tasks.
-*   **Kishan-AI:** An AI-powered agricultural assistant built with React.
-*   **File Compression Tool:** A C++ utility leveraging binary trees and min-heaps for efficient data compression.
-
-### 📈 GitHub Stats
-[![GitHub Streak](https://github-readme-streak-stats-beta-rust.vercel.app?user=Shreyansh2025&theme=github-dark)](https://git.io/streak-stats)
 ---
-📫 **Let's Connect:** https://www.linkedin.com/in/shreyansh-surana-dev/ | shreyanshsurana100@gmail.com]
+
+### 🛠️ Languages & Stack
+
+**Languages**
+<p align="left">
+  <a href="https://isocpp.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="38" height="38"/></a>
+  <a href="https://www.python.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="38" height="38"/></a>
+  <a href="https://www.typescriptlang.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="38" height="38"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="38" height="38"/></a>
+  <a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="SQL" width="38" height="38"/></a>
+</p>
+
+**Backend, Databases & Infrastructure**
+<p align="left">
+  <a href="https://fastapi.tiangolo.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="38" height="38"/></a>
+  <a href="https://nodejs.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="38" height="38"/></a>
+  <a href="https://expressjs.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="38" height="38"/></a>
+  <a href="https://www.microsoft.com/sql-server" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" width="38" height="38"/></a>
+  <a href="https://www.mongodb.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="38" height="38"/></a>
+  <a href="https://ubuntu.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="38" height="38"/></a>
+  <a href="https://nginx.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="Nginx" width="38" height="38"/></a>
+</p>
+
+**Frontend & Tools**
+<p align="left">
+  <a href="https://react.dev/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="38" height="38"/></a>
+  <a href="https://tailwindcss.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="38" height="38"/></a>
+  <a href="https://git-scm.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="38" height="38"/></a>
+  <a href="https://code.visualstudio.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="38" height="38"/></a>
+</p>
+
+---
+
+### 🚀 Selected Work
+
+- **[BrochureIQ](https://github.com/Shreyansh2025/BONC_Project)** — Converts PDF and image catalogs into structured, searchable product data using Python, FastAPI, PyMuPDF, Pillow, Groq LLMs (with deterministic heuristic fallback), local ONNX `rembg`, SQL Server, and React/TypeScript.
+- **BONC Search AI & Admin Platform** — Hybrid lexical + catalog spell-correction + FAISS semantic search service paired with a BM25F + Reciprocal Rank Fusion (RRF) platform and a React/TypeScript Admin Dashboard supporting versioned category configs and atomic rollback.
+- **[Second Brain](https://github.com/Shreyansh2025/second-brain)** ([Live](https://second-brain-ten-phi.vercel.app)) — Multi-user AI knowledge vault built with React, Node.js, Express, and MongoDB featuring JWT auth, Telegram bot integration, non-blocking background AI synthesis (TL;DRs & entities), SSRF-safe article ingestion, and Socket.IO sync.
+- **[SafeHer](https://github.com/Shreyansh2025/SafeHer)** — Women's safety platform combining a React Native (Expo) app, real-time Leaflet + Socket.IO Guardian Web map portal, Twilio/Vonage alerts, MySQL backend, and an Arduino + ESP8266 Wi-Fi hardware SOS trigger.
+
+---
+
+### 📈 GitHub Activity
+
+[![GitHub Streak](https://github-readme-streak-stats-beta-rust.vercel.app?user=Shreyansh2025&theme=github-dark&hide_border=true)](https://git.io/streak-stats)
+
+---
+
+📫 **Connect:** [Portfolio](https://shreyansh-surana.ai.studio/) · [LinkedIn](https://www.linkedin.com/in/shreyansh-surana-dev/) · [LeetCode](https://leetcode.com/u/ShreyanshSurana) · [X](https://x.com/Shreyansh_1_0) · `shreyanshsurana100@gmail.com`
