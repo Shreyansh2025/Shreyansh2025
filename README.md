@@ -1,10 +1,15 @@
 ### Hi there, I'm Shreyansh Surana
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-shreyansh--surana.ai.studio-1C1E1D?style=flat-square&logo=googlechrome&logoColor=white)](https://shreyansh-surana.ai.studio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shreyansh_Surana-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shreyansh-surana-dev/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-300%2B_Solved-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/ShreyanshSurana)
+[![X](https://img.shields.io/badge/X-@Shreyansh__1__0-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Shreyansh_1_0)
+
 Final-year **B.Tech Computer Science & Engineering** student (Class of 2027) focused on **Backend Systems**, **Document & Search Pipelines**, and **Full-Stack Engineering**.
 
 - 🌐 **Portfolio:** [shreyansh-surana.ai.studio](https://shreyansh-surana.ai.studio/)
 - 💼 **Experience:** Former Software Engineering Intern at **Costipro Technologies Pvt. Ltd. | BONC Network** (built FastAPI & SQL Server backend services, BrochureIQ document pipelines, and hybrid semantic search) & Frontend Web Development Intern at **Heal Bharat**.
-- 🏆 **Milestones:** **GATE 2026 Qualified (CS)** · **300+ DSA problems solved in C++** on [LeetCode](https://leetcode.com/u/ShreyanshSurana) · **Google Gemini Student Ambassador** · **Google Cloud "Arcade Legend"**.
+- 🏆 **Milestones:** **GATE 2026 Qualified (CS)** · **300+ DSA problems solved in C++** · **Google Gemini Student Ambassador** · **Google Cloud "Arcade Legend"**.
 - 🤝 **Open to:** Backend & Software Engineering roles (2027) and open-source collaboration.
 
 ---
@@ -43,6 +48,18 @@ Final-year **B.Tech Computer Science & Engineering** student (Class of 2027) foc
 
 ### 🚀 Selected Work
 
+<p align="left">
+  <a href="https://github.com/Shreyansh2025/BONC_Project">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shreyansh2025&repo=BONC_Project&theme=github_dark&hide_border=true" alt="BrochureIQ" />
+  </a>
+  <a href="https://github.com/Shreyansh2025/second-brain">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shreyansh2025&repo=second-brain&theme=github_dark&hide_border=true" alt="Second Brain" />
+  </a>
+  <a href="https://github.com/Shreyansh2025/SafeHer">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shreyansh2025&repo=SafeHer&theme=github_dark&hide_border=true" alt="SafeHer" />
+  </a>
+</p>
+
 - **[BrochureIQ](https://github.com/Shreyansh2025/BONC_Project)** — Converts PDF and image catalogs into structured, searchable product data using Python, FastAPI, PyMuPDF, Pillow, Groq LLMs (with deterministic heuristic fallback), local ONNX `rembg`, SQL Server, and React/TypeScript.
 - **BONC Search AI & Admin Platform** — Hybrid lexical + catalog spell-correction + FAISS semantic search service paired with a BM25F + Reciprocal Rank Fusion (RRF) platform and a React/TypeScript Admin Dashboard supporting versioned category configs and atomic rollback.
 - **[Second Brain](https://github.com/Shreyansh2025/second-brain)** ([Live](https://second-brain-ten-phi.vercel.app)) — Multi-user AI knowledge vault built with React, Node.js, Express, and MongoDB featuring JWT auth, Telegram bot integration, non-blocking background AI synthesis (TL;DRs & entities), SSRF-safe article ingestion, and Socket.IO sync.
@@ -50,9 +67,11 @@ Final-year **B.Tech Computer Science & Engineering** student (Class of 2027) foc
 
 ---
 
-### 📈 GitHub Activity
+### 📈 Activity & Problem Solving
 
 [![GitHub Streak](https://github-readme-streak-stats-beta-rust.vercel.app?user=Shreyansh2025&theme=github-dark&hide_border=true)](https://git.io/streak-stats)
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/ShreyanshSurana?theme=dark&font=JetBrains%20Mono&ext=heatmap)](https://leetcode.com/u/ShreyanshSurana)
 
 ---
 
