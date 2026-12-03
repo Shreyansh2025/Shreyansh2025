@@ -48,23 +48,10 @@ Final-year **B.Tech Computer Science & Engineering** student (Class of 2027) foc
 
 ### 🚀 Selected Work
 
-<p align="left">
-  <a href="https://github.com/Shreyansh2025/BONC_Project">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shreyansh2025&repo=BONC_Project&theme=github_dark&hide_border=true" alt="BrochureIQ" />
-  </a>
-  <a href="https://github.com/Shreyansh2025/second-brain">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shreyansh2025&repo=second-brain&theme=github_dark&hide_border=true" alt="Second Brain" />
-  </a>
-  <a href="https://github.com/Shreyansh2025/SafeHer">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Shreyansh2025&repo=SafeHer&theme=github_dark&hide_border=true" alt="SafeHer" />
-  </a>
-</p>
-
 - **[BrochureIQ](https://github.com/Shreyansh2025/BONC_Project)** — Converts PDF and image catalogs into structured, searchable product data using Python, FastAPI, PyMuPDF, Pillow, Groq LLMs (with deterministic heuristic fallback), local ONNX `rembg`, SQL Server, and React/TypeScript.
 - **BONC Search AI & Admin Platform** — Hybrid lexical + catalog spell-correction + FAISS semantic search service paired with a BM25F + Reciprocal Rank Fusion (RRF) platform and a React/TypeScript Admin Dashboard supporting versioned category configs and atomic rollback.
 - **[Second Brain](https://github.com/Shreyansh2025/second-brain)** ([Live](https://second-brain-ten-phi.vercel.app)) — Multi-user AI knowledge vault built with React, Node.js, Express, and MongoDB featuring JWT auth, Telegram bot integration, non-blocking background AI synthesis (TL;DRs & entities), SSRF-safe article ingestion, and Socket.IO sync.
 - **[SafeHer](https://github.com/Shreyansh2025/SafeHer)** — Women's safety platform combining a React Native (Expo) app, real-time Leaflet + Socket.IO Guardian Web map portal, Twilio/Vonage alerts, MySQL backend, and an Arduino + ESP8266 Wi-Fi hardware SOS trigger.
-
 ---
 
 ### 📈 Activity & Problem Solving
